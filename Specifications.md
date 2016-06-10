@@ -96,7 +96,7 @@ Un élément commentable peut avoir plusieurs commentaires.
 
 ## Règles métiers sur les déchets
 
-![Ampoule](https://github.com/vivreanantes/VivreANantes_Complements/blob/master/resources/images/petites/ampoule_petit.png)
+![Diagramme de classe déchets](https://github.com/vivreanantes/VivreANantes_Complements/blob/master/doc/export/DiagClasse_Dechets.png)
 
 ### Déchets
 
@@ -139,6 +139,8 @@ _Médicament_
 _Toxique_
 
 ## Règles métiers sur les lieux
+
+![Diagramme des classes lieux](https://github.com/vivreanantes/VivreANantes_Complements/blob/master/doc/export/DiagClasse_Lieux.png)
 
 ### Emplacements
 
@@ -185,11 +187,6 @@ RM-LI_HORAIRES_07
 
 Dans le cas où il n’y a pas de plage horaire, on affiche L’horaire (on ne peut pas calculer "ouvert aujourd’hui et demain).
 Exemple : 
-
-
-
-
-
 
 ## Règles métiers images
 
