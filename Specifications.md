@@ -96,6 +96,8 @@ Un élément commentable peut avoir plusieurs commentaires.
 
 ## Règles métiers sur les déchets
 
+![Ampoule](https://github.com/vivreanantes/VivreANantes_Complements/blob/master/resources/images/petites/ampoule_petit.png)
+
 ### Déchets
 
 RM-DE_DECHET_01
