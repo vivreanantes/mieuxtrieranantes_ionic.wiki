@@ -96,7 +96,7 @@ Un élément commentable peut avoir plusieurs commentaires.
 
 ## Règles métiers sur les déchets
 
-![Diagramme de classe déchets](https://github.com/vivreanantes/VivreANantes_Complements/blob/master/doc/export/DiagClasse_Dechets.png)
+![Diagramme de classe déchets](https://raw.githubusercontent.com/vivreanantes/VivreANantes_Complements/master/doc/export/DiagClasse_Dechets.png)
 
 ### Déchets
 
@@ -330,6 +330,16 @@ _Exemple : voir index.html_
 
 RM-PA-VERSAPPLI_01
 On modifie la version de l'application en modifiant certains fichiers de configuration. Les endroits de cette modification sont spécifiés avec l'identifiant de cette règle métier.
+
+## Format JSON
+
+Les informations présentées dans l'application sont sauvegardées au format JSON
+
+![Diagramme de classe déchets](https://raw.githubusercontent.com/vivreanantes/VivreANantes_Complements/master/doc/export/DiagClasse_JSON.png)
+
+Ces JSON sont issus des exportations via macro
+
+![Diagramme de classe déchets](https://raw.githubusercontent.com/vivreanantes/VivreANantes_Complements/master/doc/export/DiagClasse_Macros.png)
 
 # Fonctionnalités détaillées
 
