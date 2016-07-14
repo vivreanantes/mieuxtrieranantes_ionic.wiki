@@ -66,7 +66,7 @@ RM-RE_MOTS-CLES_03
 Il n’y a pas d’accents dans les mots clés.
 _Exemple : 'dechet'_
 
-## Modes de recherche
+### Modes de recherche
 
 RM-RE_MODE-RECH_01
 Il existe 2 modes de recherche : les recherches exactes et les recherches partielles
@@ -82,6 +82,32 @@ _Exemple : « yaourt » renvoie « pot de yaourt »_
 RM-RE_MODE-RECH_04
 Pour les recherches exactes, des mots approchants (prévus manuellement) renvoie aussi les résultats.
 _Exemple : mot clé « yaourt », mot approchant « yahourt »_
+
+### Recherche centralisée
+
+RM-RE_CENTR-RECH_01
+Sur la première page, l’utilisateur a possibilité de trouver directement ce qu'il cherche concernant le tri : une association, un déchet…
+_Exemple : Jean cherche comment trier une bouteille de vin : il tape « vin ». L’application fournit une liste comportant « bouteille de vin », « bouchon de liège », « impasse du vin »._
+
+### Recherche intelligente
+
+RM-RE_RECH_INT_01
+Si on saisit plusieurs termes dans une recherche, les résultats sont  la somme de tous les résultats. Les éléments correspondant à plusieurs termes sont affichés en premier.
+_Exemple : “voiture” et “huile” renvoie “huile végétale”, “huile de friture”, “bouteille d’huile”, “batterie de voiture”._
+
+RM-RE_RECH_INT_02
+Si on fait une recherche, on peut mettre au singulier ou au pluriel. Dans une première phase, on retirera uniquement le “s” à la fin des mots, même si cela n’est pas toujours pertinent (exemple “sens” équivaut à “sen”).
+
+RM-RE_RECH_INT_03
+Pour une recherche, les accents ne sont pas pris en compte.
+_Exemple “lamoricière” équivaut à “lamoriciere”._
+
+RM-RE_RESULT_REC_01
+Pour les lieux, on présente par les lieux présentés en fonction de la distance vis à vis de la localisation actuelle.
+
+RM-RE_RESULT_REC_02
+Sur les recherches par adresse, on ne garde que le nom.
+_Exemple “rue de Lamoricière” correspond à la recherche “lamoricière”._
 
 ## Règles métiers sur les remontées d'information
 
@@ -180,18 +206,19 @@ _Exemple :  lu+ma+me+je+ve_
 
 RM-LI_HORAIRES_04
 La première partie d’une plage horaire est le jour exact, ou les jours de début et de fin.
-Exemples : 150115
-                 0101-2305+
+_Exemples : 150115, 0101-2305_
+
 RM-LI_HORAIRES_05
 La deuxième partie est les jours de la semaine (lu, ma, me, je, ve, sa et di).
-Exemples : lu+ma+me+je+ve
+_Exemples : lu+ma+me+je+ve_
+
 RM-LI_HORAIRES_06
 La deuxième partie est les horaires de début et de fin.
-Exemples : 10h00-12h30+14h00-19h00
-RM-LI_HORAIRES_07
+_Exemples : 10h00-12h30+14h00-19h00_
 
-Dans le cas où il n’y a pas de plage horaire, on affiche L’horaire (on ne peut pas calculer "ouvert aujourd’hui et demain).
-Exemple : 
+RM-LI_HORAIRES_07
+Dans le cas où il n’y a pas de plage horaire, on affiche l’horaire (on ne peut pas calculer "ouvert aujourd’hui et demain).
+_Exemple : "Le premier samedi de chaque mois de 8h à 12h"_
 
 ## Règles métiers images
 
@@ -207,7 +234,7 @@ RM-TR_IMAGE_03
 Les images communes sont mises dans le répertoire images.
 
 RM-TR_IMAGE_04
-Les images spécifiques sont mis dans le sous-répertoire images/<NOM_SPECIFIQUE>.
+Les images spécifiques à une version sont mises dans le sous-répertoire images/<NOM_SPECIFIQUE>.
 _Exemple : images/montpellier._
 
 ### Originaux
@@ -245,7 +272,6 @@ Les libellés spécifiques sont regroupés dans « libelles_specifiques ». Ils 
 RM-TR_LIBELLES_04
 Les libellés peuvent correspondre à des templates.
 _Exemple : La structure {nom} est situé à {adresse}._
-
 
 ## Règles métiers navigation
 
@@ -345,48 +371,6 @@ Les informations présentées dans l'application sont sauvegardées au format JS
 Ces JSON sont issus des exportations via macro
 
 ![Diagramme de classe déchets](https://raw.githubusercontent.com/vivreanantes/VivreANantes_Complements/master/doc/export/DiagClasse_Macros.png)
-
-# Fonctionnalités détaillées
-
-## Recherche unique
-
-Sur la première page, L’utilisateur a possibilité de trouver directement
-ce qu'il cherche concernant le tri : une association, un déchet…
-
-_Exemple : Jean cherche comment trier une bouteille de vin : il tape_
-_« vin ». L’application fournit une liste comportant « bouteille de_
-_vin », « bouchon de liège », « impasse du vin »._
-
-## Recherche intelligente
-
--   Plusieurs termes.
-
-    Si on saisit plusieurs termes dans une recherche, les résultats sont
-    la somme de tous les résultats. Les éléments correspondant à
-    plusieurs termes sont affichés en premier.
-
-    Exemple “voiture” et “huile” renvoie “huile végétale”, “huile de
-    friture”, “bouteille d’huile”, “batterie de voiture”.
-
--   Singulier-pluriel.
-
-    Si on fait une recherche, on peut mettre au singulier ou au pluriel.
-    Dans une première phase, on retirera uniquement le “s” à la fin des
-    mots, même si cela n’est pas toujours pertinent (exemple “sens”
-    équivaut à “sen”).
-
--   Accent
-
-    Pour une recherche, les accents ne sont pas pris en compte.
-
-    _Exemple “lamoricière” équivaut à “lamoriciere”._
-
-Pour les lieux, on présente par les lieux présentés en fonction de la
-distance vis à vis de la localisation actuelle.
-
-Sur les recherches par adresse, on ne garde que le nom.
-_Exemple “rue de_
-_Lamoricière” correspond à la recherche “lamoricière”._
 
 # Annexes
 
