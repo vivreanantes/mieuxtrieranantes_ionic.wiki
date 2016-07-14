@@ -83,7 +83,6 @@ RM-RE_MODE-RECH_04
 Pour les recherches exactes, des mots approchants (prévus manuellement) renvoie aussi les résultats.
 _Exemple : mot clé « yaourt », mot approchant « yahourt »_
 
-
 ## Règles métiers sur les remontées d'information
 
 ### Commentaires
@@ -152,11 +151,17 @@ Les structures possèdent en plus une adresse, qui est une chaîne de caractère
 _Exemple : "adresseTemp" : "Avenue du Professeur Jean Rouxel 44470 Carquefou"_
 
 RM-LI_EMPLACEMENT_03
-`Une adresse est découpée en 8 parties :`
-`adresse 1, adresse 2, adresse 3,`
-`code postal, ville, pays`
-`latitude, longitude,`
-`zone (exemple : quartier administratif)`
+Une adresse est découpée en 9 parties : adresse 1, adresse 2, adresse 3, 
+code postal, ville, pays, latitude, longitude, zone, sous-zone.
+
+RM-LI_EMPLACEMENT_04
+Pour Nantes Métropole, les zones sont : Nantes, "Hors Nantes Nord Loire", "Hors Nantes Sud Loire".
+
+RM-LI_EMPLACEMENT_05
+Pour Nantes Métropole, les sous-zones sont les quartiers administratifs pour la zone Nantes, le nom de la ville pour les zones "Hors Nantes Nord Loire", "Hors Nantes Sud Loire" : 
+_L'ensemble des valeurs est donc : Bellevue/Chantenay/Sainte-Anne , Breil/Barberie , Centre Ville 
+Dervallières/Zola , Doulon/Bottière , Hauts Pavés/Saint Félix ,Ile De Nantes 
+Malakoff/Saint-Donatien , Nantes Erdre , Nantes Nord , Nantes Sud , Basse-Goulaine , Bouaye , Bouguenais , Brains , Carquefou , Couëron , Indre , La Chapelle-sur-Erdre , La Montagne , Le Pellerin , Les Sorinières , Mauves-sur-Loire ,  , Orvault , Rezé , Saint-Aignan de Grand Lieu , Saint-Herblain , Saint-Jean-de-Boiseau , Saint-Léger-les-Vignes , Saint-Sébastien-sur-Loire , Sainte-Luce-sur-Loire , Sautron , Thouaré-sur-Loire , Vertou_
 
 ### Horaires
 
@@ -213,7 +218,7 @@ On conserve l’original de l’image ayant permis de générer une image.
 RM-TR_ORIGINA_02
 On conserve une version grande (si possible 1240x1240) des images PNG.
 
-RM-TR_ORIGINA_02
+RM-TR_ORIGINA_03
 On conserve une version SVG du logo (permettant de le modifier facilement)
 
 ## Règles métiers transverses
@@ -234,10 +239,10 @@ Exemple : le texte détaillant un conteneur (ce qu’il peut accueillir) – qui
 RM-TR_LIBELLES_02
 Les libellés communs à l’application sont regroupés dans « libelles_commun »
 
-RM-TR_LIBELLES_02
+RM-TR_LIBELLES_03
 Les libellés spécifiques sont regroupés dans « libelles_specifiques ». Ils proviennent des tableurs.
 
-RM-TR_LIBELLES_03
+RM-TR_LIBELLES_04
 Les libellés peuvent correspondre à des templates.
 _Exemple : La structure {nom} est situé à {adresse}._
 
@@ -245,16 +250,16 @@ _Exemple : La structure {nom} est situé à {adresse}._
 ## Règles métiers navigation
 
 RM-TR_NAVIG_01
-Le bouton “y aller” permet de lancer L’application Android associé aux itinéraires, ou sur un PC d’ouvrir le site google maps.
+Le bouton “y aller” permet de lancer l’application associée aux itinéraires, ou sur un PC d’ouvrir le site google maps.
 
 RM-TR_NAVIG_02
-Le bouton “appeler” permet de lancer L’application Android associé aux itinéraires, ou sur un PC d’ouvrir le site google maps.
+Le bouton “appeler” permet de lancer l’application associée aux itinéraires, ou sur un PC d’ouvrir le site google maps.
 
 RM-TR_NAVIG_03
-Le bouton “écrire” permet de téléphoner.
+Le bouton “écrire” permet de lancer l'application associée aux emails, ou sur un PC est un mailto.
 
 RM-TR_NAVIG_04
-Il est possible d’accéder à une page particulière avec une url spécifique (ceci est nécessaire aux réseaux sociaux) ;
+Il est possible d’accéder à une page particulière avec une url spécifique (ceci est nécessaire aux réseaux sociaux).
 
 RM-TR_NAVIG_05
 Le bouton 'retour' du téléphone permet de quitter l’application si il est appelé depuis la page d’accueil. Il demande cependant une confirmation.
