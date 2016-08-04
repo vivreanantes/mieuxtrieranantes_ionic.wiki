@@ -294,10 +294,10 @@ RM-TR_NAVIG_06
 Le bouton 'retour' du téléphone permet de revenir à la page supérieure s’il est appelé en dehors de la page d’accueil.
 `« page supérieure » correspond au schéma de navigation.
 
-## Pages
+## Règles métiers pages
 
 RM-TR_PAGE_01
-La barre de boutons permet d'accéder aux pages principalges : accueil, trier, carte, lieux, infos.
+La barre de boutons permet d'accéder aux pages principales : accueil, trier, carte, lieux, infos.
 
 RM-TR_PAGE_02
 Le bouton de menu permet d'accéder aux pages secondaires, qui changent selon la version du logiciel.
