@@ -261,7 +261,7 @@ Une “chaîne de données sans accents” respecte la règle des chaînes de do
 
 RM-TR_LIBELLES_01
 Certains textes ne sont pas spécifiés dans les JSON, mais sont remplacés par l’application.
-Exemple : le texte détaillant un conteneur (ce qu’il peut accueillir) – qui correspond à 'descr' – est remplacé au moment de l’affichage, selon le mode de collecte.
+_Exemple : le texte détaillant un conteneur (ce qu’il peut accueillir) – qui correspond à 'descr' – est remplacé au moment de l’affichage, selon le mode de collecte._
 
 RM-TR_LIBELLES_02
 Les libellés communs à l’application sont regroupés dans « libelles_commun »
@@ -292,7 +292,16 @@ Le bouton 'retour' du téléphone permet de quitter l’application si il est ap
 
 RM-TR_NAVIG_06
 Le bouton 'retour' du téléphone permet de revenir à la page supérieure s’il est appelé en dehors de la page d’accueil.
-`« page supérieure » correspond au schéma de navigation.`
+`« page supérieure » correspond au schéma de navigation.
+
+## Pages
+
+RM-TR_PAGE_01
+La barre de boutons permet d'accéder aux pages principalges : accueil, trier, carte, lieux, infos.
+
+RM-TR_PAGE_02
+Le bouton de menu permet d'accéder aux pages secondaires, qui changent selon la version du logiciel.
+_Exemple : pour Nantes : zéro déchets, perturbations, jeux, configuration, à propos._
 
 ## Règles métiers interactions avec le téléphone
 
