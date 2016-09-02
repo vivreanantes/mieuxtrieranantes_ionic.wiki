@@ -73,7 +73,7 @@ En ligne de commande, taper :
 Un navigateur s’ouvre à l’adresse http://localhost:8100. C’est prêt !
 Note : Sur la console, le process Ionic reste ouvert. Tapez quit pour le terminer.
 
-## Compilation Android (Génération d'un fichier APK pour le DEBUG)
+## Compilation Android (fichier APK pour le DEBUG)
 
 En ligne de commande :
 
@@ -81,73 +81,71 @@ En ligne de commande :
 
 Exemple de trace :
 
-Running command: "c:\Program Files (x86)\nodejs\node.exe" c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\hooks\after_prepare\010_add_platform_class.js c:/dev/UwAmp/www/mieuxtrieranantes_ionic_test
-add to body class: platform-android
-Running command: cmd "/s /c "c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\cordova\build.bat""
-ANDROID_HOME=C:\dev\android-sdk\sdk
-JAVA_HOME=C:\Program Files\Java\jdk1.7.0_17
-Running: c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\gradlew cdvBuildDebug -b c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\build.gradle -Dorg.gradle.daemon=true
-:preBuild
-:compileDebugNdk
-:preDebugBuild
-:checkDebugManifest
-:CordovaLib:compileLint
-:CordovaLib:copyDebugLint UP-TO-DATE
-:CordovaLib:mergeDebugProguardFiles
-:CordovaLib:preBuild
-:CordovaLib:preDebugBuild
-:CordovaLib:checkDebugManifest
-:CordovaLib:prepareDebugDependencies
-:CordovaLib:compileDebugAidl
-:CordovaLib:compileDebugRenderscript
-:CordovaLib:generateDebugBuildConfig
-:CordovaLib:generateDebugAssets UP-TO-DATE
-:CordovaLib:mergeDebugAssets
-:CordovaLib:generateDebugResValues
-:CordovaLib:generateDebugResources
-:CordovaLib:packageDebugResources
-:CordovaLib:processDebugManifest
-:CordovaLib:processDebugResources
-:CordovaLib:generateDebugSources
-:CordovaLib:compileDebugJavaNote: Some input files use or override a deprecated API.
-:CordovaLib:processDebugJavaRes UP-TO-DATE
-:CordovaLib:packageDebugJar
-:CordovaLib:compileDebugNdk
-:CordovaLib:packageDebugJniLibs UP-TO-DATE
-:CordovaLib:packageDebugLocalJar UP-TO-DATE
-:CordovaLib:packageDebugRenderscript UP-TO-DATE
-:CordovaLib:bundleDebug
-:prepareAndroidCordovaLibUnspecifiedDebugLibrary
-:prepareDebugDependencies
-:compileDebugAidl
-:compileDebugRenderscript
-:generateDebugBuildConfig
-:generateDebugAssets UP-TO-DATE
-:mergeDebugAssets
-:generateDebugResValues
-:generateDebugResources
-:mergeDebugResources
-:processDebugManifest
-:processDebugResources
-:generateDebugSources
-:compileDebugJava
-:preDexDebug
-:dexDebug
-:processDebugJavaRes UP-TO-DATE
-:validateDebugSigning
-:packageDebug
-:zipalignDebug
-:assembleDebug
-:cdvBuildDebug
+> Running command: "c:\Program Files (x86)\nodejs\node.exe" c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\hooks\after_prepare\010_add_platform_class.js c:/dev/UwAmp/www/mieuxtrieranantes_ionic_test
+> add to body class: platform-android
+> Running command: cmd "/s /c "c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\cordova\build.bat""
+> ANDROID_HOME=C:\dev\android-sdk\sdk
+> JAVA_HOME=C:\Program Files\Java\jdk1.7.0_17
+> Running: c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\gradlew cdvBuildDebug -b c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\build.gradle -Dorg.gradle.daemon=true
+> :preBuild
+> :compileDebugNdk
+> :preDebugBuild
+> :checkDebugManifest
+> :CordovaLib:compileLint
+> :CordovaLib:copyDebugLint UP-TO-DATE
+> :CordovaLib:mergeDebugProguardFiles
+> :CordovaLib:preBuild
+> :CordovaLib:preDebugBuild
+> :CordovaLib:checkDebugManifest
+> :CordovaLib:prepareDebugDependencies
+> :CordovaLib:compileDebugAidl
+> :CordovaLib:compileDebugRenderscript
+> :CordovaLib:generateDebugBuildConfig
+> :CordovaLib:generateDebugAssets UP-TO-DATE
+> :CordovaLib:mergeDebugAssets
+> :CordovaLib:generateDebugResValues
+> :CordovaLib:generateDebugResources
+> :CordovaLib:packageDebugResources
+> :CordovaLib:processDebugManifest
+> :CordovaLib:processDebugResources
+> :CordovaLib:generateDebugSources
+> :CordovaLib:compileDebugJavaNote: Some input files use or override a deprecated API.
+> :CordovaLib:processDebugJavaRes UP-TO-DATE
+> :CordovaLib:packageDebugJar
+> :CordovaLib:compileDebugNdk
+> :CordovaLib:packageDebugJniLibs UP-TO-DATE
+> :CordovaLib:packageDebugLocalJar UP-TO-DATE
+> :CordovaLib:packageDebugRenderscript UP-TO-DATE
+> :CordovaLib:bundleDebug
+> :prepareAndroidCordovaLibUnspecifiedDebugLibrary
+> :prepareDebugDependencies
+> :compileDebugAidl
+> :compileDebugRenderscript
+> :generateDebugBuildConfig
+> :generateDebugAssets UP-TO-DATE
+> :mergeDebugAssets
+> :generateDebugResValues
+> :generateDebugResources
+> :mergeDebugResources
+> :processDebugManifest
+> :processDebugResources
+> :generateDebugSources
+> :compileDebugJava
+> :preDexDebug
+> :dexDebug
+> :processDebugJavaRes UP-TO-DATE
+> :validateDebugSigning
+> :packageDebug
+> :zipalignDebug
+> :assembleDebug
+> :cdvBuildDebug
+> BUILD SUCCESSFUL
 
-BUILD SUCCESSFUL
+Le package APK se trouve dans le répertoire **platforms\android\build\outputs\apk** du projet.
 
-**Le package APK se trouve dans le répertoire platforms\android\build\outputs\apk**
-
-
-## Build Package Android (PROD)
+## Compilation Android (fichier APK pour la PRODUCTION)
 
 Même chose que le mode debug, il faut ensuite utiliser les outils Android standard pour effectuer des releases officielles (alignement ZIP APK + Signature APK).
 
-Note : Plusieurs fichiers Android doivent être modifiés pour que les infos correspondent à l’application cible (Par ex : platforms\android\AndroidManifest.xml)
+**Note **: Plusieurs fichiers Android doivent être modifiés pour que les infos correspondent à l’application cible (Par ex : platforms\android\AndroidManifest.xml)
 
