@@ -43,7 +43,8 @@ MAC OSX
 ## Installation dépendances librairies JS
 
 Librairies externes Javascript nécessaires au projet (décrites dans bower.json)
-Les librairies sont déployées dans le répertoire www/lib du projet.
+
+Les librairies sont déployées dans le répertoire **www/lib** du projet.
 
      bower install
 
