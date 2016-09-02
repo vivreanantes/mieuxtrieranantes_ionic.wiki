@@ -12,6 +12,13 @@ Vérification de bonne installation : en ligne de commande tapez
 ``npm --version
 Si les versions s’affichent c’est que tout est OK
 
+## Installation modules nodejs
+
+Le répertoire courant doit être celui du projet.
+
+   npm install cordova
+   npm install
+
 ### Installation Ionic (global)
 
 Ionic étant un ensemble de modules nodejs, il s’installe avec NPM
