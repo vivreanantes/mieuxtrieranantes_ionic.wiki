@@ -2,4 +2,4 @@
 
 Pour installer et tester l'application :
 
-[Installation-et-compilation](https://github.com/vivreanantes/mieuxtrieranantes_ionic/wiki/Installation-et-compilation)
+[Installation et Compilation](https://github.com/vivreanantes/mieuxtrieranantes_ionic/wiki/Installation-et-compilation)
