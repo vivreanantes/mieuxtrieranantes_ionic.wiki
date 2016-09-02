@@ -22,11 +22,12 @@ Le répertoire courant doit être celui du projet.
 ## Ajout plateforme Android / iOS
 
 PC
-    ionic platform add android
+
+     ionic platform add android
 
 MAC OSX
 
-    ionic platform add ios
+     ionic platform add ios
 
 ## Ajout plugins Cordova
 
@@ -43,13 +44,12 @@ Librairies externes Javascript nécessaires au projet (décrites dans bower.json
 
      bower install
 
+## Lancement projet (navigateur web)
 
-> Lancement projet 
-
-Pas de serveur Web local nécessaire puisque Ionic en contient un
+Il n'y a pas de serveur Web local nécessaire puisque Ionic en contient un
 En ligne de commande, taper :
 
-        ionic serve
+     ionic serve
 
 Gulp startup tasks: 0=sass, 1=watch
 Running live reload server: undefined
@@ -72,7 +72,7 @@ ionic $
 Un navigateur s’ouvre à l’adresse http://localhost:8100. C’est prêt !
 Note : Sur la console, le process Ionic reste ouvert. Tapez quit pour le terminer.
 
-> Build Package Android (DEBUG)
+## Compilation Android (Génération d'un fichier APK pour le DEBUG)
 
 En ligne de commande :
 
@@ -141,16 +141,8 @@ Running: c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\gradlew
 
 BUILD SUCCESSFUL
 
-Total time: 51.9 secs
-Built the following apk(s):
-	c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\build\outputs\apk\android-debug.apk
+**Le package APK se trouve dans le répertoire platforms\android\build\outputs\apk**
 
-Le package APK se trouve dans le répertoire platforms\android\build\outputs\apk
-
-## Compléments
- : npm install -g gulp
-J'ai ajouté une variable d'environnement : SET ANDROID_HOME=C:\dev\android-sdk\sdk
-L'adresse chez moi : http://192.168.1.28:8100/#
 
 ## Build Package Android (PROD)
 
