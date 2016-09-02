@@ -16,8 +16,8 @@ Si les versions s’affichent c’est que tout est OK
 
 Le répertoire courant doit être celui du projet.
 
-   npm install cordova
-   npm install
+    npm install cordova
+    npm install
 
 ### Installation Ionic (global)
 
