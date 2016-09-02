@@ -1,1 +1,5 @@
-Mieux trier à Nantes, V2
+# Mieux trier à Nantes, V2
+
+Pour installer et tester l'application :
+
+[Installation-et-compilation](https://github.com/vivreanantes/mieuxtrieranantes_ionic/wiki/Installation-et-compilation)
