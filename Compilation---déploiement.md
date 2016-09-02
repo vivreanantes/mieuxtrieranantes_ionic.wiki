@@ -1,12 +1,11 @@
-Manuel Installation V2 (Angular JS)
+# Manuel Installation
 
-## WINDOWS / MAC OS X
+L'application est basée sur [AngularJS](https://angularjs.org)et [Ionic](http://ionicframework.com).
 
-### Installation NodeJS (global)
+## Prérequis
 
-https://nodejs.org/en/
-
-_Choisir une version 4.x.x (la version 5.x n’est pas encore compatible Ionic)_
+- Installation [NodeJS](https://nodejs.org/en)
+- Choisir une version 4.x.x (la version 5.x n’est pas encore compatible Ionic)
 
 Vérification de bonne installation : en ligne de commande tapez 
 ``node --version
