@@ -1,5 +1,3 @@
-# Manuel Installation
-
 L'application est basée sur [AngularJS](https://angularjs.org) et [Ionic](http://ionicframework.com).
 
 ## Prérequis
