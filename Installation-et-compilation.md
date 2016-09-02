@@ -19,7 +19,7 @@ Le répertoire courant doit être celui du projet.
     npm install cordova
     npm install
 
-**Note ** : L'installation peut prendre du temps !
+**Note**: L'installation peut prendre du temps !
 
 ## Ajout plateforme Android / iOS
 
