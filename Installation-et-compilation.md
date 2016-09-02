@@ -41,6 +41,7 @@ MAC OSX
 ## Installation dépendances librairies JS
 
 Librairies externes Javascript nécessaires au projet (décrites dans bower.json)
+Les librairies sont déployées dans le répertoire www/lib du projet.
 
      bower install
 
@@ -51,23 +52,23 @@ En ligne de commande, taper :
 
      ionic serve
 
-Gulp startup tasks: 0=sass, 1=watch
-Running live reload server: undefined
-Watching: 0=www/**/*, 1=!www/lib/**/*
-[13:15:50] Using gulpfile c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\gulpfile.js
-[13:15:50] Starting 'sass'...
-[13:15:50] Starting 'watch'...
-[13:15:50] Finished 'watch' after 9.82 ms
-[13:15:51] Finished 'sass' after 1.41 s
-Running dev server:  http://localhost:8100
-Ionic server commands, enter:
-  restart or r to restart the client app from the root
-  goto or g and a url to have the app navigate to the given url
-  consolelogs or c to enable/disable console log output
-  serverlogs or s to enable/disable server log output
-  quit or q to shutdown the server and exit
+> Gulp startup tasks: 0=sass, 1=watch
+> Running live reload server: undefined
+> Watching: 0=www/**/*, 1=!www/lib/**/*
+> [13:15:50] Using gulpfile c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\gulpfile.js
+> [13:15:50] Starting 'sass'...
+> [13:15:50] Starting 'watch'...
+> [13:15:50] Finished 'watch' after 9.82 ms
+> [13:15:51] Finished 'sass' after 1.41 s
+> Running dev server:  http://localhost:8100
+> Ionic server commands, enter:
+>   restart or r to restart the client app from the root
+>   goto or g and a url to have the app navigate to the given url
+>   consolelogs or c to enable/disable console log output
+>   serverlogs or s to enable/disable server log output
+>   quit or q to shutdown the server and exit
 
-ionic $
+> ionic $
 
 Un navigateur s’ouvre à l’adresse http://localhost:8100. C’est prêt !
 Note : Sur la console, le process Ionic reste ouvert. Tapez quit pour le terminer.
