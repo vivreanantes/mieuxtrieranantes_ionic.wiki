@@ -12,45 +12,37 @@ Vérification de bonne installation : en ligne de commande tapez
 ``npm --version
 Si les versions s’affichent c’est que tout est OK
 
-## Installation modules nodejs
+## Installation des dépendances Nodejs
 
 Le répertoire courant doit être celui du projet.
 
     npm install cordova
     npm install
 
-### Installation Ionic (global)
+## Ajout plateforme Android / iOS
 
-Ionic étant un ensemble de modules nodejs, il s’installe avec NPM
-Ligne de commande :
+PC
+    ionic platform add android
 
-npm install -g cordova ionic
+MAC OSX
 
-Exemple de trace :
-C:\Users\romeo\AppData\Roaming\npm\cordova -> C:\Users\romeo\AppData\Roaming\npm\node_modules\cordova\bin\cordova
-C:\Users\romeo\AppData\Roaming\npm\ionic -> C:\Users\romeo\AppData\Roaming\npm\node_modules\ionic\bin\ionic
-cordova@5.4.1 C:\Users\romeo\AppData\Roaming\npm\node_modules\cordova
-├── ansi@0.3.0
-├── underscore@1.7.0
-├── q@1.0.1
-├── nopt@3.0.1 (abbrev@1.0.7)
-├── update-notifier@0.5.0 (is-npm@1.0.0, string-length@1.0.1, chalk@1.1.1, repeating@1.1.3, semver-diff@2.1.0, configstore@1.4.0, latest-version@1.0.1)
+    ionic platform add ios
 
-└── cordova-lib@5.4.1 (valid-identifier@0.0.1, opener@1.4.1, properties-parser@0.2.3, nopt@3.0.6, rc@0.5.2, semver@4.3.6, shelljs@0.3.0, dep-graph@1.1.0, npmconf@2.1.2, xcode@0.8.0, init-package-json@1.9.1, cordova-serve@1.0.0, request@2.47.0, tar@1.0.2, glob@4.0.6, aliasify@1.8.0, cordova-app-hello-world@3.10.0, cordova-js@4.1.2, npm@2.14.15)
+## Ajout plugins Cordova
 
-### Montage projet MTN
+    cordova plugin add cordova-plugin-device
+    cordova plugin add cordova-plugin-console
+    cordova plugin add cordova-plugin-whitelist
+    cordova plugin add cordova-plugin-splashscreen
+    cordova plugin add cordova-plugin-keyboard
+    cordova plugin add cordova-plugin-geolocation
 
-Dézipper l’archive du projet dans le répertoire souhaité
-En ligne de commande, aller dans le répertoire du projet et taper :
+## Installation dépendances librairies JS
 
-   npm install
-Cela installera les dépendances indiquées dans le fichier package.json du projet
+Librairies externes Javascript nécessaires au projet (décrites dans bower.json)
 
-puis :
+     bower install
 
-     ionic platform ios android
-
-Cela installera la configuration Cordova nécessaire pour pouvoir faire un package Android sur ce projet. Note : Sur Windows il y a un WARNING: Applications for platform ios can not be built on this OS - win32.
 
 > Lancement projet 
 
