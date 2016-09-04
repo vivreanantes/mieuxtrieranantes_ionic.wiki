@@ -77,6 +77,18 @@ Note : Sur la console, le process Ionic reste ouvert. Tapez quit pour le termine
 
 ## Compilation Android (fichier APK pour le DEBUG)
 
+Installer Android SDK Tools
+
+Attention : bien choisir "SDK Tools Only" (exemple : installer_r24.3.3-windows.exe )
+
+Lieu téléchargement : http://developer.android.com/sdk/index.html#download
+
+Exemple emplacement installation : C:\dev\android-sdk\sdk
+
+Vérifier que ANDROID_HOME existe bien : 
+
+      SET ANDROID_HOME=C:\dev\android-sdk\sdk
+
 En ligne de commande :
 
       ionic build android
