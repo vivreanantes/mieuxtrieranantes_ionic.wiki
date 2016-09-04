@@ -44,7 +44,8 @@ Librairies externes Javascript nécessaires au projet (décrites dans bower.json
 
 Les librairies sont déployées dans le répertoire **www/lib** du projet.
 
-     bower install
+    npm install -g bower
+    bower install
 
 ## Lancement projet (navigateur web)
 
