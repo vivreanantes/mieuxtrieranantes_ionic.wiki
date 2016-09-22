@@ -163,3 +163,10 @@ Même chose que le mode debug, il faut ensuite utiliser les outils Android stand
 
 **Note **: Plusieurs fichiers Android doivent être modifiés pour que les infos correspondent à l’application cible (Par ex : platforms\android\AndroidManifest.xml)
 
+## Splash et icon
+
+To generate both icons and splash screens, follow the instructions above and run:
+> ionic resources
+
+
+
