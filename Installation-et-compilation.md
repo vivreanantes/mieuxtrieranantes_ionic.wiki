@@ -77,7 +77,7 @@ Note : Sur la console, le process Ionic reste ouvert. Tapez quit pour le termine
 
 ## Compilation Android (fichier APK pour le DEBUG)
 
-Installer Android SDK Tools
+### Installer Android SDK Tools
 
 Attention : bien choisir "SDK Tools Only" (exemple : installer_r24.3.3-windows.exe )
 
@@ -85,12 +85,9 @@ Lieu téléchargement : http://developer.android.com/sdk/index.html#download
 
 Exemple emplacement installation : C:\dev\android-sdk\sdk
 
-Vérifier que ANDROID_HOME existe bien : 
+### Définir ANDROID_HOME, puis lancer la compilation :
 
-      SET ANDROID_HOME=C:\dev\android-sdk\sdk
-
-En ligne de commande :
-
+      SET ANDROID_HOME=C:\dev\android-sdk
       ionic build android
 
 Exemple de trace :
@@ -98,7 +95,7 @@ Exemple de trace :
 > Running command: "c:\Program Files (x86)\nodejs\node.exe" c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\hooks\after_prepare\010_add_platform_class.js c:/dev/UwAmp/www/mieuxtrieranantes_ionic_test
 > add to body class: platform-android
 > Running command: cmd "/s /c "c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\cordova\build.bat""
-> ANDROID_HOME=C:\dev\android-sdk\sdk
+> ANDROID_HOME=C:\dev\android-sdk
 > JAVA_HOME=C:\Program Files\Java\jdk1.7.0_17
 > Running: c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\gradlew cdvBuildDebug -b c:\dev\UwAmp\www\mieuxtrieranantes_ionic_test\platforms\android\build.gradle -Dorg.gradle.daemon=true
 > :preBuild
@@ -163,10 +160,8 @@ Même chose que le mode debug, il faut ensuite utiliser les outils Android stand
 
 **Note **: Plusieurs fichiers Android doivent être modifiés pour que les infos correspondent à l’application cible (Par ex : platforms\android\AndroidManifest.xml)
 
-## Splash et icon
+## Création Splashscreen et icon
 
 To generate both icons and splash screens, follow the instructions above and run:
+> cd C:\dev\github-repositories\mieuxtrieranantes_ionic\prepare\nantes\resources
 > ionic resources
-
-
-
