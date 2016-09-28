@@ -16,6 +16,7 @@ Le répertoire courant doit être celui du projet.
 
     npm install cordova
     npm install
+    npm install -g ionic
 
 **Note**: L'installation peut prendre du temps ! Les dépendances du projet sont définies dans le fichier package.json
 
