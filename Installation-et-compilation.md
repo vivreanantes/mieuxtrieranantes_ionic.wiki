@@ -2,6 +2,7 @@ L'application est basée sur [AngularJS](https://angularjs.org) et [Ionic](http:
 
 ## Prérequis
 
+- **Ionic v1** http://ionicframework.com/ Pour installer la dernière mise à jour de Ionic v1 :
 - Installation [NodeJS](https://nodejs.org/en)
 - Choisir une version 4.x.x (la version 5.x n’est pas encore compatible Ionic)
 
@@ -15,8 +16,10 @@ Si les versions s’affichent c’est que tout est OK
 Le répertoire courant doit être celui du projet.
 
     npm install cordova
+    npm install -g ionic@1.7.16
+    npm install -g bower
     npm install
-    npm install -g ionic
+    bower install
 
 **Note**: L'installation peut prendre du temps ! Les dépendances du projet sont définies dans le fichier package.json
 
