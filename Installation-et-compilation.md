@@ -41,6 +41,7 @@ MAC OSX
     cordova plugin add cordova-plugin-splashscreen
     cordova plugin add cordova-plugin-keyboard
     cordova plugin add cordova-plugin-geolocation
+    cordova plugin add cordova-plugin-inappbrowser.git
 
 ## Installation dépendances librairies JS
 
