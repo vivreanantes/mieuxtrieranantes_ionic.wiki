@@ -6,6 +6,10 @@ L'application est basée sur [AngularJS](https://angularjs.org) et [Ionic](http:
 - Installation [NodeJS](https://nodejs.org/en)
 - Choisir une version 4.x.x (la version 5.x n’est pas encore compatible Ionic)
 
+
+     i.e. npm install npm@latest -g
+
+
 Vérification de bonne installation : en ligne de commande tapez 
 ``node --version
 ``npm --version
