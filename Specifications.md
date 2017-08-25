@@ -237,6 +237,17 @@ RM-TR_IMAGE_04
 Les images spécifiques à une version sont mises dans le sous-répertoire images/<NOM_SPECIFIQUE>.
 _Exemple : images/montpellier._
 
+RM-TR_IMAGE_05
+Les photos ont la plus grande largeur ou la plus grande hauteur de 1240.
+
+RM-TR_IMAGE_06
+Les photos originales sont sauvées.
+_Exemple : VivreANantes_Complements\resources\lieux\originales_
+
+RM-TR_IMAGE_07
+Les fichiers sources (montage) sont sauvés.
+_Exemple : Gimp dans VivreANantes_Complements\resources\images\originales_
+
 ### Originaux
 
 RM-TR_ORIGINA_01
@@ -334,6 +345,9 @@ Les recherches s’effectuent sur les mots clés dans la langue courante.
 RM-LA_LANGUE_07
 Les données présentées sont celles de la langue courante.
 
+RM-LA_LANGUE_08
+Si la langue courante n'est pas définie, on prend le français.
+
 ## Règles métiers accessibilité
 
 RM-PA_ACCESSI_01
@@ -348,6 +362,10 @@ Le même contenu est présenté pour les versions « application » ou la versio
 
 RM-PA_LANGUE_01
 On peut sauver la langue de l'utilisateur
+
+RM-PA_LANGUE_02
+Si un paramètre est n'est pas sauvé, on prend celui défini dans le fichier de paramétrage.
+_Exemple : Le fichier ParamsDatas.js définit la clé "defaultlanguage" qui faut "fr"._
 
 RM-PA_ADRESSE_02
 On peut sauver l’adresse du domicile dans le paramétrage, pour donner des résultats plus précis.
