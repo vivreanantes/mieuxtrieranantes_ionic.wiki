@@ -91,11 +91,11 @@ _Exemple : Jean cherche comment trier une bouteille de vin : il tape « vin ». 
 
 ### Recherche intelligente
 
-RM-RE_RECH_INT_01
+RM-RE_RECH_INT_01 **not_implemented**
 Si on saisit plusieurs termes dans une recherche, les résultats sont  la somme de tous les résultats. Les éléments correspondant à plusieurs termes sont affichés en premier.
 _Exemple : “voiture” et “huile” renvoie “huile végétale”, “huile de friture”, “bouteille d’huile”, “batterie de voiture”._
 
-RM-RE_RECH_INT_02
+RM-RE_RECH_INT_02 **not_implemented**
 Si on fait une recherche, on peut mettre au singulier ou au pluriel. Dans une première phase, on retirera uniquement le “s” à la fin des mots, même si cela n’est pas toujours pertinent (exemple “sens” équivaut à “sen”).
 
 RM-RE_RECH_INT_03
@@ -113,10 +113,10 @@ _Exemple “rue de Lamoricière” correspond à la recherche “lamoricière”
 
 ### Commentaires
 
-RM-UP_COMMENT_01 :
+RM-UP_COMMENT_01 : **à_faire**
 Un élément commentable possède obligatoirement un code.
 
-RM-UP_COMMENT_02 :
+RM-UP_COMMENT_02 : **not_implemented**
 Un élément commentable peut avoir plusieurs commentaires.
 
 ## Règles métiers sur les déchets
@@ -280,7 +280,7 @@ Les libellés communs à l’application sont regroupés dans « libelles_commun
 RM-TR_LIBELLES_03
 Les libellés spécifiques sont regroupés dans « libelles_specifiques ». Ils proviennent des tableurs.
 
-RM-TR_LIBELLES_04
+RM-TR_LIBELLES_04 **not_implemented**
 Les libellés peuvent correspondre à des templates.
 _Exemple : La structure {nom} est situé à {adresse}._
 
@@ -295,13 +295,13 @@ Le bouton “appeler” permet de lancer l’application associée aux itinérai
 RM-TR_NAVIG_03
 Le bouton “écrire” permet de lancer l'application associée aux emails, ou sur un PC est un mailto.
 
-RM-TR_NAVIG_04
+RM-TR_NAVIG_04 **not_implemented**
 Il est possible d’accéder à une page particulière avec une url spécifique (ceci est nécessaire aux réseaux sociaux).
 
 RM-TR_NAVIG_05
 Le bouton 'retour' du téléphone permet de quitter l’application si il est appelé depuis la page d’accueil. Il demande cependant une confirmation.
 
-RM-TR_NAVIG_06
+RM-TR_NAVIG_06 **not_implemented**
 Le bouton 'retour' du téléphone permet de revenir à la page supérieure s’il est appelé en dehors de la page d’accueil.
 `« page supérieure » correspond au schéma de navigation.
 
@@ -316,10 +316,10 @@ _Exemple : pour Nantes : zéro déchets, perturbations, jeux, configuration, à 
 
 ## Règles métiers interactions avec le téléphone
 
-RM-TR_TELEPHONE_01
+RM-TR_TELEPHONE_01 **not_implemented**
 L’application ne nécessite pas les droits de connexion internet : les formulaires sont remplacés par des liens mailto, les actualités ne sont pas récupérées.
 
-RM-TR_TELEPHONE_02
+RM-TR_TELEPHONE_02 **not_implemented**
 Durant le chargement de l’application, on affiche le logo et un texte qui décrit les dernières évolutions.
 
 ### Règles métiers gestion des langues
@@ -333,11 +333,11 @@ L’application peut être utilisée dans d’autres langues, définies au dépa
 RM-LA_LANGUE_03
 Si sa traduction n’existe pas, on affiche le mot en français.
 
-RM-LA_LANGUE_04
+RM-LA_LANGUE_04 **not_implemented**
 Le drapeau représente la langue courante.
 
-RM-LA_LANGUE_05
-On bascule dans une autre langue en cliquant sur un drapeau.
+RM-LA_LANGUE_05 
+On bascule dans une autre langue en cliquant sur un bouton.
 
 RM-LA_LANGUE_06
 Les recherches s’effectuent sur les mots clés dans la langue courante.
@@ -350,7 +350,7 @@ Si la langue courante n'est pas définie, on prend le français.
 
 ## Règles métiers accessibilité
 
-RM-PA_ACCESSI_01
+RM-PA_ACCESSI_01 **not_implemented**
 L’application respecte le niveau d’accessibilité WCAG2.0 AA.
 
 ## Règles métiers Neutralité du net
@@ -373,17 +373,17 @@ On peut sauver l’adresse du domicile dans le paramétrage, pour donner des ré
 RM-PA_SAUVE_01
 Le paramétrage de l'application est conservé si on quitte l'application et que l'on relance.
 
-RM-PA_SAUVE_02
+RM-PA_SAUVE_02 **not_implemented**
 L'utilisateur peut supprimer le paramétrage de l'application.
 
 RM-PA_BOUTON_01
 Un bouton permet d'accéder à la page de paramétrage.
 
 RM-PA_BOUTON_02
-Le bouton paramétrage change d'aspect si le paramétrage n'a pas été réalisé.
+Un bandeau clignotant est visible si le paramétrage n'a pas été réalisé.
 
 RM-PA-ADAP_01
-On peut basculer le code source de l'application en modifiant une chaine de caractère "adaptation". Les endroits de cette modification sont spécifiés avec l'identifiant de cette règle métier.
+On peut basculer le code source de l'application (passer de la version 'Nantes' à la version 'Montpellier') en modifiant quelques chaînes de caractère. Les endroits de cette modification sont spécifiés avec l'identifiant de cette règle métier.
 _Exemple : voir index.html_
 
 RM-PA-VERSAPPLI_01
