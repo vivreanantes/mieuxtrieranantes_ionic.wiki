@@ -399,6 +399,77 @@ Ces JSON sont issus des exportations via macro
 
 ![Diagramme de classe déchets](https://raw.githubusercontent.com/vivreanantes/VivreANantes_Complements/master/doc/export/DiagClasse_Macros.png)
 
+## Quiz
+
+RM-QZ_OPTIONS_01
+Les options du quiz permettent de filtrer (retirer) des questions et des réponses.
+
+RM-QZ_OPTIONS_02
+Le niveau est une option du quiz.
+
+RM-QZ_OPTIONS_03
+Le mode de tri est une option du quiz.
+
+RM-QZ_RESULT_01
+Lors de l'affichage des résultats, on donne une note et un rappel des questions avec ppur chacune des questions l'information "reponses correctes ou incorrectes.
+
+RM-QZ_RESULT_02
+Si on clique sur une réponse, on ouvre une modale "réponse corrigée".
+
+RM-QZ_RESULT_03
+La modale "réponse corrigée" présente la question et sa correction (description).
+
+RM-QZ_RESULT_04
+Le rappel "réponse correcte ou incorrecte" correspond à la couleur verte et rouge.
+
+RM-QZ_QUESTION_01
+Il existe plusieurs réponses correctes possibles par questions.
+
+RM-QZ_QUESTION_02
+Les modes de collecte possibles correspondent à un code, un titre, un résumé, une image.
+
+RM-QZ_QUESTION_03
+Les questions correspondent à un code, un titre, un titre en anglais, un résumé, un résumé en anglais, une description (la "correction de la question), une description en anglais, une liste de codes de modes de collecte.
+
+RM-QZ_QUESTION_04
+La correction correspond à la réponse (description de la question) et à l'information "réponse correcte ou incorrecte".
+
+RM-QZ-NAVIG_01
+Le temps d'affichage de la réponse dépend du nombre de mots de la réponse (description) de la question.
+
+RM-QZ-NAVIG_02
+La première question est affichée des l'arrivée sur le quiz (pas de choix d'options).
+
+RM-QZ-NAVIG_03
+Il existe 3 étapes au quiz : l'affichage des questions, le changement des options, l'affichage du résultat.
+
+RM-QZ-NAVIG_04
+On peut changer les options durant l'affichage du quiz.
+
+RM-QZ-NAVIG_05
+Lorsque l'on clique sur une option durant l'affichage des questions, la modale "changement option" s'ouvre.
+
+RM-QZ-CHANGOPT_01
+La modale "changement option" montre le titre, la description et les différentes valeurs possibles de l'option, un bouton ok, un bouton annuler.
+
+RM-QZ-OPTIONS_04
+Une option correspond à un code, un titre, un titre en anglais, une description, une description en anglais.
+
+RM-QZ-OPTIONS_05
+???? Option par défaut ?????
+
+RM-QZ-NAVIG_06
+Lorsque l'on change les options on recharge un nouveau jeu de questions.
+
+RM-QZ_QUESTION_06
+Le jeu de question est un tirage aléatoire des questions après l'application des filtres des options.
+
+RM-QZ_QUESTION_05
+Le nombre de questions du jeu de questions est paramétrable.
+
+RM-QZ_RESULT_07
+Lors de l'affichage du résultat on affiche le niveau.
+
 # Annexes
 
 ## Annexe 1
